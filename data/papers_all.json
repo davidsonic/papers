@@ -281374,7 +281374,7 @@
     "announcementDate": "2024-04-15",
     "hfUpvotes": 14,
     "githubRepo": "https://github.com/mbanani/probe3d",
-    "githubStars": 366,
+    "githubStars": 367,
     "aiSummary": "Visual foundation models are analyzed for their 3D awareness through task-specific probes and zero-shot inference on frozen features, revealing limitations.",
     "aiKeywords": [
       "3D awareness",
@@ -296759,7 +296759,7 @@
     "announcementDate": "2024-05-03",
     "hfUpvotes": 52,
     "githubRepo": "https://github.com/hvision-nku/storydiffusion",
-    "githubStars": 6513,
+    "githubStars": 6514,
     "aiSummary": "StoryDiffusion, combining consistent self-attention and semantic motion prediction, enables generation of coherent and stable images and videos from textual descriptions.",
     "aiKeywords": [
       "diffusion-based generative models",
@@ -308077,7 +308077,7 @@
     "announcementDate": "2024-07-12",
     "hfUpvotes": 30,
     "githubRepo": "https://github.com/VITA-Group/Q-GaLore",
-    "githubStars": 207,
+    "githubStars": 206,
     "aiSummary": "Q-GaLore reduces memory usage for training large language models by combining quantization and low-rank projection, surpassing GaLore and LoRA in terms of efficiency and performance.",
     "aiKeywords": [
       "Training Large Language Models",
@@ -328804,7 +328804,7 @@
     "announcementDate": "2024-07-30",
     "hfUpvotes": 29,
     "githubRepo": "https://github.com/InternLM/MindSearch",
-    "githubStars": 6943,
+    "githubStars": 6942,
     "aiSummary": "MindSearch, an LLM-based multi-agent framework, improves web information seeking and integration through parallel processing and hierarchical retrieval, achieving better performance than existing solutions.",
     "aiKeywords": [
       "Large Language Models",
@@ -344520,7 +344520,7 @@
     "announcementDate": "2024-08-09",
     "hfUpvotes": 174,
     "githubRepo": "https://github.com/poloclub/transformer-explainer",
-    "githubStars": 9301,
+    "githubStars": 9302,
     "aiSummary": "Transformer Explainer is an interactive visualization tool that allows non-experts to understand the inner workings of the GPT-2 model through real-time experimentation and visualization in a web browser.",
     "aiKeywords": [
       "Transformers",
@@ -401006,7 +401006,7 @@
     "announcementDate": "2024-10-04",
     "hfUpvotes": 43,
     "githubRepo": "https://github.com/apple/ml-depth-pro",
-    "githubStars": 5830,
+    "githubStars": 5831,
     "aiSummary": "Depth Pro is a fast and accurate zero-shot monocular depth estimation model that generates high-resolution depth maps using a multi-scale transformer and a combined real-synthetic training protocol.",
     "aiKeywords": [
       "zero-shot",
@@ -409807,7 +409807,7 @@
     "announcementDate": "2024-10-10",
     "hfUpvotes": 41,
     "githubRepo": "https://github.com/jy0205/Pyramid-Flow",
-    "githubStars": 3215,
+    "githubStars": 3216,
     "aiSummary": "A unified pyramidal flow matching algorithm with a single Diffusion Transformer enables efficient high-quality video generation by interlinking pyramid stages and compressing full-resolution history.",
     "aiKeywords": [
       "pyramidal flow matching",
@@ -467174,7 +467174,7 @@
     "announcementDate": "2024-11-21",
     "hfUpvotes": 33,
     "githubRepo": "https://github.com/vchitect/vbench",
-    "githubStars": 1875,
+    "githubStars": 1876,
     "aiSummary": "VBench++ is a comprehensive benchmark suite for video generation that evaluates models across specific, hierarchical dimensions using fine-grained metrics and human preference annotations, offering insights into model strengths, weaknesses, and gaps compared to image generation models.",
     "aiKeywords": [
       "video generation quality",
@@ -478427,7 +478427,7 @@
     "announcementDate": "2024-11-28",
     "hfUpvotes": 15,
     "githubRepo": "https://github.com/jasongzy/Make-It-Animatable",
-    "githubStars": 533,
+    "githubStars": 537,
     "aiSummary": "Make-It-Animatable is a data-driven method that converts 3D humanoid models into animatable avatars quickly and effectively using a particle-based shape autoencoder and a coarse-to-fine strategy.",
     "aiKeywords": [
       "particle-based shape autoencoder",
@@ -484217,7 +484217,7 @@
     "announcementDate": "2024-12-03",
     "hfUpvotes": 26,
     "githubRepo": "https://github.com/PolymathicAI/the_well",
-    "githubStars": 4632,
+    "githubStars": 4633,
     "aiSummary": "A large-scale dataset collection, The Well, provides diverse numerical simulations for benchmarking machine learning models in physical systems simulation.",
     "aiKeywords": [
       "surrogate models",
@@ -489494,7 +489494,7 @@
     "announcementDate": "2024-12-05",
     "hfUpvotes": 29,
     "githubRepo": "https://github.com/YS-IMTech/Imagine360",
-    "githubStars": 192,
+    "githubStars": 193,
     "aiSummary": "Imagine360 generates high-quality, personalized 360\u00b0 videos with rich motion patterns using dual-branch denoising, antipodal masks, and elevation-aware designs.",
     "aiKeywords": [
       "dual-branch design",
@@ -491602,7 +491602,7 @@
     "announcementDate": "2024-12-06",
     "hfUpvotes": 91,
     "githubRepo": "https://github.com/Microsoft/TRELLIS",
-    "githubStars": 14584,
+    "githubStars": 14597,
     "aiSummary": "A 3D generation method using a unified SLAT representation and rectified flow transformers achieves high-quality results across different formats and conditions.",
     "aiKeywords": [
       "Structured LATent (SLAT)",
@@ -492178,7 +492178,7 @@
     "announcementDate": "2024-12-06",
     "hfUpvotes": 61,
     "githubRepo": "https://github.com/NVlabs/VILA",
-    "githubStars": 3871,
+    "githubStars": 3872,
     "aiSummary": "NVILA, a family of VLMs, optimizes efficiency and accuracy through a scale-then-compress approach, enhancing performance across various benchmarks while reducing computational costs.",
     "aiKeywords": [
       "Visual language models",
@@ -530646,7 +530646,7 @@
     "announcementDate": "2025-01-03",
     "hfUpvotes": 48,
     "githubRepo": "https://github.com/Lightricks/LTX-Video",
-    "githubStars": 11744,
+    "githubStars": 11754,
     "aiSummary": "LTX-Video, a transformer-based latent diffusion model, integrates Video-VAE and denoising transformer for efficient high-resolution video generation with temporal consistency.",
     "aiKeywords": [
       "transformer-based latent diffusion model",
@@ -553001,7 +553001,7 @@
     "announcementDate": "2025-01-22",
     "hfUpvotes": 22,
     "githubRepo": "https://github.com/DepthAnything/Video-Depth-Anything",
-    "githubStars": 2400,
+    "githubStars": 2399,
     "aiSummary": "Video Depth Anything provides high-quality, consistent depth estimation for long videos using an efficient spatial-temporal head and a temporal consistency loss, achieving state-of-the-art performance in zero-shot video depth estimation.",
     "aiKeywords": [
       "monocular depth estimation",
@@ -608941,7 +608941,7 @@
     "announcementDate": "2025-02-21",
     "hfUpvotes": 171,
     "githubRepo": "https://github.com/google-research/big_vision",
-    "githubStars": 3589,
+    "githubStars": 3588,
     "aiSummary": "SigLIP 2, a multilingual vision-language encoder, improves upon SigLIP with unified training techniques, enhancing performance in zero-shot classification, image-text retrieval, localization, and dense prediction across various model sizes and data diversity.",
     "aiKeywords": [
       "vision-language encoders",
@@ -668497,7 +668497,7 @@
     "announcementDate": "2025-05-28",
     "hfUpvotes": 111,
     "githubRepo": "https://github.com/Paper2Poster/Paper2Poster",
-    "githubStars": 4111,
+    "githubStars": 4112,
     "aiSummary": "A benchmark and metric suite for poster generation evaluates visual quality, coherence, and content accuracy, leading to a multi-agent pipeline that outperforms existing models with reduced computational cost.",
     "aiKeywords": [
       "top-down pipeline",
@@ -675616,7 +675616,7 @@
     "announcementDate": "2025-05-29",
     "hfUpvotes": 37,
     "githubRepo": "https://github.com/microsoft/renderformer",
-    "githubStars": 990,
+    "githubStars": 991,
     "aiSummary": "RenderFormer is a transformer-based neural rendering pipeline that renders images from triangle representations without per-scene training and with full global illumination effects.",
     "aiKeywords": [
       "neural rendering pipeline",
@@ -678391,7 +678391,7 @@
     "announcementDate": "2025-05-29",
     "hfUpvotes": 5,
     "githubRepo": "https://github.com/songw-zju/PixelThink",
-    "githubStars": 43,
+    "githubStars": 44,
     "aiSummary": "PixelThink enhances reasoning segmentation by integrating task difficulty and model uncertainty in reinforcement learning, improving efficiency and accuracy.",
     "aiKeywords": [
       "multimodal large language models",
@@ -681201,7 +681201,7 @@
     "announcementDate": "2025-05-30",
     "hfUpvotes": 17,
     "githubRepo": "https://github.com/mlcommons/croissant",
-    "githubStars": 931,
+    "githubStars": 933,
     "aiSummary": "AIDSAFE uses multi-agent deliberation to create high-quality safety policy datasets, enhancing LLM safety without compromising utility.",
     "aiKeywords": [
       "LLMs",
@@ -684813,7 +684813,7 @@
     "announcementDate": "2025-06-02",
     "hfUpvotes": 23,
     "githubRepo": "https://github.com/anvo25/vlms-are-biased",
-    "githubStars": 117,
+    "githubStars": 116,
     "aiSummary": "Vision language models exhibit strong biases in counting and identification tasks, demonstrating a failure mode that persist even with additional instructions or context.",
     "aiKeywords": [
       "large language models",
@@ -687687,7 +687687,7 @@
     "announcementDate": "2025-06-03",
     "hfUpvotes": 73,
     "githubRepo": "https://github.com/open-thought/reasoning-gym",
-    "githubStars": 1570,
+    "githubStars": 1571,
     "aiSummary": "Reasoning Gym provides a library of reasoning environments with verifiable rewards and procedural data generation for reinforcement learning, enabling the evaluation and training of reasoning models at varying difficulty levels.",
     "aiKeywords": [
       "reinforcement learning",
@@ -688173,7 +688173,7 @@
     "announcementDate": "2025-06-03",
     "hfUpvotes": 33,
     "githubRepo": "https://github.com/inclusionAI/AReaL",
-    "githubStars": 5973,
+    "githubStars": 5975,
     "aiSummary": "AReaL, a fully asynchronous reinforcement learning system, decouples generation and training to achieve higher GPU utilization and up to 2.57x training speedup for large language models on reasoning tasks.",
     "aiKeywords": [
       "reinforcement learning",
@@ -703240,7 +703240,7 @@
     "announcementDate": "2025-06-06",
     "hfUpvotes": 64,
     "githubRepo": "https://github.com/ByteDance-Seed/SeedVR",
-    "githubStars": 1502,
+    "githubStars": 1503,
     "aiSummary": "SeedVR2 is a one-step diffusion-based video restoration model that uses adaptive window attention and feature matching loss to achieve high visual quality with reduced computational cost compared to existing methods.",
     "aiKeywords": [
       "diffusion-based video restoration",
@@ -707994,7 +707994,7 @@
     "announcementDate": "2025-06-09",
     "hfUpvotes": 20,
     "githubRepo": "https://github.com/IBM/AssetOpsBench",
-    "githubStars": 2600,
+    "githubStars": 2603,
     "aiSummary": "A unified framework, AssetOpsBench, is introduced to enable end-to-end automation of industrial asset lifecycle management through domain-specific AI agents.",
     "aiKeywords": [
       "AI agents",
@@ -710012,7 +710012,7 @@
     "announcementDate": "2025-06-10",
     "hfUpvotes": 100,
     "githubRepo": "https://github.com/openbmb/minicpm",
-    "githubStars": 12155,
+    "githubStars": 12158,
     "aiSummary": "MiniCPM4, a highly efficient large language model for end-side devices, achieves superior performance using innovations in sparse attention, pre-training datasets, training algorithms, and inference systems.",
     "aiKeywords": [
       "InfLLM v2",
@@ -712128,7 +712128,7 @@
     "announcementDate": "2025-06-10",
     "hfUpvotes": 8,
     "githubRepo": "https://github.com/sierra-research/tau2-bench",
-    "githubStars": 2639,
+    "githubStars": 2642,
     "aiSummary": "tau\u00b2-bench introduces a dual-control benchmark for conversational AI agents in telecommunications, simulating user-agent collaboration and evaluating their performance in reasoning and coordination.",
     "aiKeywords": [
       "Dec-POMDP",
@@ -722000,7 +722000,7 @@
     "announcementDate": "2025-06-13",
     "hfUpvotes": 8,
     "githubRepo": "https://github.com/HorizonRobotics/EmbodiedGen",
-    "githubStars": 742,
+    "githubStars": 743,
     "aiSummary": "EmbodiedGen is a platform that generates high-quality, photorealistic 3D assets at low cost, enabling scalable and realistic embodied AI research through generative AI techniques.",
     "aiKeywords": [
       "3D assets",
@@ -741834,7 +741834,7 @@
     "announcementDate": "2025-06-25",
     "hfUpvotes": 69,
     "githubRepo": "https://github.com/SkyworkAI/Matrix-Game",
-    "githubStars": 3061,
+    "githubStars": 3063,
     "aiSummary": "Matrix-Game, a controllable game world generation model trained in a two-stage process, outperforms existing models by producing high-quality, action-controllable, and physically consistent Minecraft world videos.",
     "aiKeywords": [
       "Matrix-Game",
@@ -744758,7 +744758,7 @@
     "announcementDate": "2025-06-26",
     "hfUpvotes": 18,
     "githubRepo": "https://github.com/robotwin-Platform/RoboTwin",
-    "githubStars": 3131,
+    "githubStars": 3133,
     "aiSummary": "RoboTwin 2.0 is a scalable simulation framework for bimanual robotic manipulation that uses expert data synthesis and structured domain randomization to generate diverse and realistic synthetic data, improving sim-to-real transfer and generalization.",
     "aiKeywords": [
       "multimodal large language models",
@@ -745685,7 +745685,7 @@
     "announcementDate": "2025-06-27",
     "hfUpvotes": 46,
     "githubRepo": "https://github.com/EvolvingLMMs-Lab/multimodal-search-r1",
-    "githubStars": 492,
+    "githubStars": 493,
     "aiSummary": "MMSearch-R1, a reinforcement learning framework, enables large multimodal models to perform efficient, on-demand, multi-turn search in real-world environments, outperforming existing approaches.",
     "aiKeywords": [
       "multimodal models",
@@ -746400,7 +746400,7 @@
     "announcementDate": "2025-06-27",
     "hfUpvotes": 17,
     "githubRepo": "https://github.com/katanemo/archgw",
-    "githubStars": 7151,
+    "githubStars": 7150,
     "aiSummary": "A preference-aligned routing framework using a compact 1.5B model effectively matches queries to user-defined domains and action types, outperforming proprietary models in subjective evaluation criteria.",
     "aiKeywords": [
       "large language models",
@@ -757734,7 +757734,7 @@
     "announcementDate": "2025-07-08",
     "hfUpvotes": 168,
     "githubRepo": "https://github.com/MemTensor/MemOS",
-    "githubStars": 12660,
+    "githubStars": 12664,
     "aiSummary": "MemOS, a memory operating system for Large Language Models, addresses memory management challenges by unifying plaintext, activation-based, and parameter-level memories, enabling efficient storage, retrieval, and continual learning.",
     "aiKeywords": [
       "Large Language Models",
@@ -759356,7 +759356,7 @@
     "announcementDate": "2025-07-08",
     "hfUpvotes": 17,
     "githubRepo": "https://github.com/TIGER-AI-Lab/VLM2Vec",
-    "githubStars": 709,
+    "githubStars": 710,
     "aiSummary": "A unified framework VLM2Vec-V2 for multimodal embedding supports diverse visual forms, including videos and visual documents, improving performance across various tasks and benchmarks.",
     "aiKeywords": [
       "MMEB-V2",
@@ -759658,7 +759658,7 @@
     "announcementDate": "2025-07-08",
     "hfUpvotes": 14,
     "githubRepo": "https://github.com/SCUT-DLVCLab/AutoHDR",
-    "githubStars": 68,
+    "githubStars": 70,
     "aiSummary": "AutoHDR, a three-stage automated solution, significantly enhances historical document restoration through OCR-assisted damage localization, vision-language context prediction, and patch autoregressive appearance restoration, improving OCR accuracy and enabling human-machine collaboration.",
     "aiKeywords": [
       "OCR-assisted damage localization",
@@ -760922,7 +760922,7 @@
     "announcementDate": "2025-07-09",
     "hfUpvotes": 95,
     "githubRepo": "https://github.com/multimodal-art-projection/LatentCoT-Horizon",
-    "githubStars": 421,
+    "githubStars": 422,
     "aiSummary": "Latent reasoning in Large Language Models (LLMs) performs multi-step inference in continuous hidden states, enhancing reasoning capabilities without token-level supervision, and includes methodologies like activation-based recurrence and infinite-depth reasoning via masked diffusion models.",
     "aiKeywords": [
       "chain-of-thought (CoT)",
@@ -857811,7 +857811,7 @@
     "announcementDate": "2025-08-29",
     "hfUpvotes": 63,
     "githubRepo": "https://github.com/Accenture/mcp-bench",
-    "githubStars": 520,
+    "githubStars": 521,
     "aiSummary": "MCP-Bench evaluates large language models on complex, multi-step tasks requiring tool use, coordination, and planning across various domains.",
     "aiKeywords": [
       "large language models",
@@ -893633,7 +893633,7 @@
     "announcementDate": "2025-09-23",
     "hfUpvotes": 36,
     "githubRepo": "https://github.com/facebookresearch/meta-agents-research-environments",
-    "githubStars": 598,
+    "githubStars": 599,
     "aiSummary": "Meta Agents Research Environments (ARE) facilitate the creation and execution of complex environments for agent research, and Gaia2, a benchmark built on ARE, evaluates general agent capabilities in dynamic, asynchronous settings.",
     "aiKeywords": [
       "Meta Agents Research Environments",
@@ -908122,7 +908122,7 @@
     "announcementDate": "2025-09-29",
     "hfUpvotes": 49,
     "githubRepo": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-1.5",
-    "githubStars": 1273,
+    "githubStars": 1274,
     "aiSummary": "LLaVA-OneVision-1.5 is a family of large multimodal models that achieves state-of-the-art performance with reduced costs through efficient training and high-quality datasets.",
     "aiKeywords": [
       "Large Multimodal Models",
@@ -912034,7 +912034,7 @@
     "announcementDate": "2025-09-30",
     "hfUpvotes": 56,
     "githubRepo": "https://github.com/NVlabs/Sana",
-    "githubStars": 10043,
+    "githubStars": 10042,
     "aiSummary": "SANA-Video, a small diffusion model, efficiently generates high-resolution, high-quality videos with strong text-video alignment using linear attention and a constant-memory KV cache, achieving competitive performance at a lower cost and faster speed.",
     "aiKeywords": [
       "diffusion model",
@@ -961124,7 +961124,7 @@
     "announcementDate": "2025-10-15",
     "hfUpvotes": 89,
     "githubRepo": "https://github.com/HKUDS/RAG-Anything",
-    "githubStars": 25712,
+    "githubStars": 25719,
     "aiSummary": "RAG-Anything is a unified framework that enhances multimodal knowledge retrieval by integrating cross-modal relationships and semantic matching, outperforming existing methods on complex benchmarks.",
     "aiKeywords": [
       "Retrieval-Augmented Generation",
@@ -961407,7 +961407,7 @@
     "announcementDate": "2025-10-15",
     "hfUpvotes": 40,
     "githubRepo": "https://github.com/OpenImagingLab/FlashVSR",
-    "githubStars": 1999,
+    "githubStars": 2000,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": null,
@@ -978096,7 +978096,7 @@
     "announcementDate": "2025-10-21",
     "hfUpvotes": 29,
     "githubRepo": "https://github.com/amazon-science/chronos-forecasting",
-    "githubStars": 6569,
+    "githubStars": 6571,
     "aiSummary": "Chronos-2, a pretrained model with a group attention mechanism, achieves state-of-the-art performance in zero-shot univariate, multivariate, and covariate-informed forecasting tasks.",
     "aiKeywords": [
       "pretrained model",
@@ -1030364,7 +1030364,7 @@
     "announcementDate": "2025-11-14",
     "hfUpvotes": 104,
     "githubRepo": "https://github.com/ByteDance-Seed/depth-anything-3",
-    "githubStars": 6831,
+    "githubStars": 6832,
     "aiSummary": "Depth Anything 3 (DA3) uses a plain transformer for geometry prediction from visual inputs, achieving state-of-the-art results in camera pose estimation, any-view geometry, visual rendering, and monocular depth estimation.",
     "aiKeywords": [
       "plain transformer",
@@ -1038456,7 +1038456,7 @@
     "announcementDate": "2025-11-19",
     "hfUpvotes": 22,
     "githubRepo": "https://github.com/0russwest0/Agent-R1",
-    "githubStars": 1731,
+    "githubStars": 1732,
     "aiSummary": "A new training framework for RL-based LLM Agents is introduced, extending MDP methodology and demonstrating effectiveness on Multihop QA tasks.",
     "aiKeywords": [
       "Reinforcement Learning",
@@ -1044201,7 +1044201,7 @@
     "announcementDate": "2025-11-24",
     "hfUpvotes": 139,
     "githubRepo": "https://github.com/facebookresearch/sam3",
-    "githubStars": 12568,
+    "githubStars": 12570,
     "aiSummary": "Segment Anything Model 3 achieves state-of-the-art performance in promptable concept segmentation and tracking by leveraging a unified model architecture with decoupled recognition and localization.",
     "aiKeywords": [
       "Segment Anything Model",
@@ -1090305,7 +1090305,7 @@
     "announcementDate": "2025-12-15",
     "hfUpvotes": 41,
     "githubRepo": "https://github.com/GVCLab/PersonaLive",
-    "githubStars": 4348,
+    "githubStars": 4351,
     "aiSummary": "PersonaLive is a diffusion-based portrait animation framework that improves real-time performance through hybrid implicit signals, appearance distillation, and autoregressive streaming generation.",
     "aiKeywords": [
       "diffusion-based portrait animation",
@@ -1111776,7 +1111776,7 @@
     "announcementDate": "2025-12-23",
     "hfUpvotes": 222,
     "githubRepo": "https://github.com/OpenDCAI/DataFlow",
-    "githubStars": 8684,
+    "githubStars": 8685,
     "aiSummary": "DataFlow is an LLM-driven data preparation framework that enhances data quality and reproducibility for various tasks, improving LLM performance with automatically generated pipelines.",
     "aiKeywords": [
       "DataFlow",
@@ -1126656,7 +1126656,7 @@
     "announcementDate": "2026-01-01",
     "hfUpvotes": 111,
     "githubRepo": "https://github.com/alibaba/ROLL",
-    "githubStars": 10,
+    "githubStars": 11,
     "aiSummary": "The Agentic Learning Ecosystem (ALE) introduces a principled infrastructure for agent development, combining post-training optimization, sandbox environments, and policy alignment to enhance long-horizon training stability and performance in real-world tasks.",
     "aiKeywords": [
       "ROLL (post-training framework)",
@@ -1174787,7 +1174787,7 @@
     "announcementDate": "2026-01-27",
     "hfUpvotes": 36,
     "githubRepo": "https://github.com/QwenLM/Qwen-Agent",
-    "githubStars": 17341,
+    "githubStars": 17343,
     "aiSummary": "DeepPlanning benchmark addresses limitations of current LLM planning assessments by introducing complex, real-world tasks requiring both global optimization and local constraint reasoning.",
     "aiKeywords": [
       "agent evaluation",
@@ -1176466,7 +1176466,7 @@
     "announcementDate": "2026-01-27",
     "hfUpvotes": 8,
     "githubRepo": "https://github.com/SkyworkAI/SkyReels-V3",
-    "githubStars": 615,
+    "githubStars": 616,
     "aiSummary": "SkyReels-V3 is a unified multimodal video generation model that supports reference image-to-video, video-to-video extension, and audio-guided video generation through diffusion Transformers and in-context learning frameworks.",
     "aiKeywords": [
       "diffusion Transformers",
@@ -1181516,7 +1181516,7 @@
     "announcementDate": "2026-01-29",
     "hfUpvotes": 73,
     "githubRepo": "https://github.com/deepseek-ai/DeepSeek-OCR-2",
-    "githubStars": 3611,
+    "githubStars": 3648,
     "aiSummary": "DeepSeek-OCR 2 introduces DeepEncoder V2 that dynamically reorders visual tokens based on semantic content, enabling more human-like causal reasoning in 2D image understanding through cascaded 1D causal structures.",
     "aiKeywords": [
       "encoder-DeepEncoder V2",
@@ -1183636,7 +1183636,7 @@
     "announcementDate": "2026-01-30",
     "hfUpvotes": 43,
     "githubRepo": "https://github.com/QwenLM/Qwen3-ASR",
-    "githubStars": 4040,
+    "githubStars": 4043,
     "aiSummary": "The Qwen3-ASR family introduces speech recognition models with language identification capabilities and a non-autoregressive forced alignment model, achieving state-of-the-art performance and efficient processing.",
     "aiKeywords": [
       "speech recognition models",
@@ -1215396,7 +1215396,7 @@
     "announcementDate": "2026-04-16",
     "hfUpvotes": 41,
     "githubRepo": "https://github.com/robbyant/lingbot-map",
-    "githubStars": 19649,
+    "githubStars": 19651,
     "aiSummary": "LingBot-Map is a feed-forward 3D foundation model that reconstructs scenes from video streams using a geometric context transformer architecture with specialized attention mechanisms for coordinate grounding, dense geometric cues, and long-range drift correction, achieving stable real-time performance at 20 FPS.",
     "aiKeywords": [
       "Simultaneous Localization and Mapping",
@@ -1217155,7 +1217155,7 @@
     "announcementDate": "2026-04-16",
     "hfUpvotes": 9,
     "githubRepo": "https://github.com/SJTU-IPADS/SkVM",
-    "githubStars": 578,
+    "githubStars": 579,
     "aiSummary": "SkVM is a compilation and runtime system that enables portable and efficient execution of LLM skills across different models and platforms by treating skills as code and analyzing capability requirements.",
     "aiKeywords": [
       "LLM agents",
@@ -1254026,7 +1254026,7 @@
     "announcementDate": "2026-05-07",
     "hfUpvotes": 65,
     "githubRepo": "https://github.com/OpenBMB/MiniCPM-o",
-    "githubStars": 27267,
+    "githubStars": 27269,
     "aiSummary": "MiniCPM-o 4.5 enables real-time full-duplex multimodal interaction through Omni-Flow, a unified streaming framework that aligns inputs and outputs temporally for simultaneous perception and response.",
     "aiKeywords": [
       "multimodal large language models",
@@ -1261878,7 +1261878,7 @@
     "announcementDate": "2026-05-11",
     "hfUpvotes": 8,
     "githubRepo": "https://github.com/Imbernoulli/MLS-Bench",
-    "githubStars": 137,
+    "githubStars": 138,
     "aiSummary": "Current AI agents struggle to invent generalizable and scalable machine learning methods, relying more on engineering tuning than true method discovery, with performance bottlenecks stemming from scientific insight rather than computational resources.",
     "aiKeywords": [
       "large language models",
@@ -1266417,7 +1266417,7 @@
     "announcementDate": "2026-05-12",
     "hfUpvotes": 13,
     "githubRepo": "https://github.com/Frank-ZY-Dou/Dynamics-Modeling",
-    "githubStars": 154,
+    "githubStars": 155,
     "aiSummary": "RigidFormer is a Transformer-based model that learns mesh-free rigid-body dynamics using object-centric processing and anchor-based attention mechanisms to achieve high-fidelity simulation with efficient computation.",
     "aiKeywords": [
       "Transformer-based model",
@@ -1273950,7 +1273950,7 @@
     "announcementDate": "2026-05-14",
     "hfUpvotes": 100,
     "githubRepo": "https://github.com/NVlabs/AnyFlow",
-    "githubStars": 637,
+    "githubStars": 638,
     "aiSummary": "AnyFlow introduces a novel any-step video diffusion distillation framework that improves upon consistency distillation by optimizing full ODE sampling trajectories through flow-map transition learning and backward simulation techniques.",
     "aiKeywords": [
       "consistency distillation",
@@ -1300768,7 +1300768,7 @@
     "announcementDate": "2026-05-22",
     "hfUpvotes": 42,
     "githubRepo": "https://github.com/rajabi2001/sega",
-    "githubStars": 77,
+    "githubStars": 76,
     "aiSummary": "SEGA improves high-resolution text-to-image generation by adaptively scaling attention across RoPE components based on spatial-frequency structure during denoising steps.",
     "aiKeywords": [
       "diffusion transformers",
@@ -1302590,7 +1302590,7 @@
     "announcementDate": "2026-05-22",
     "hfUpvotes": 7,
     "githubRepo": "https://github.com/snu-mllab/Rule2DRC",
-    "githubStars": 18,
+    "githubStars": 23,
     "aiSummary": "Rule2DRC introduces a large-scale benchmark for DRC script synthesis with 1,000 rule-to-script tasks and 13,921 evaluation layouts, along with SplitTester which improves program selection through execution-based feedback.",
     "aiKeywords": [
       "DRC script synthesis",
@@ -1305378,7 +1305378,7 @@
     "announcementDate": "2026-05-25",
     "hfUpvotes": 26,
     "githubRepo": "https://github.com/microsoft/SkillLens",
-    "githubStars": 258,
+    "githubStars": 261,
     "aiSummary": "Language agents benefit from reusable skills that encode domain-specific procedures, but their effectiveness varies significantly across different extraction and consumption scenarios, requiring careful evaluation and meta-skill guidance to optimize performance.",
     "aiKeywords": [
       "language agents",
@@ -1314264,7 +1314264,7 @@
     "announcementDate": "2026-05-27",
     "hfUpvotes": 23,
     "githubRepo": "https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2",
-    "githubStars": 1273,
+    "githubStars": 1274,
     "aiSummary": "LLaVA-OneVision-2 achieves superior multimodal performance through codec-stream tokenization, windowed attention, and large-scale open supervision across video understanding, temporal grounding, and tracking tasks.",
     "aiKeywords": [
       "vision-language model",
@@ -1319800,7 +1319800,7 @@
     ],
     "publishedDate": "2026-05-27T00:00:00.000Z",
     "announcementDate": "2026-05-28",
-    "hfUpvotes": 13,
+    "hfUpvotes": 14,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": "CubePart is a generative framework that creates 3D mesh assets with explicit part structures controlled by text prompts and user-defined schemas, enabling direct integration into game engines.",
@@ -1326098,7 +1326098,7 @@
     "announcementDate": "2026-06-01",
     "hfUpvotes": 123,
     "githubRepo": "https://github.com/titanwings/colleague-skill",
-    "githubStars": 27214,
+    "githubStars": 27225,
     "aiSummary": "Person-grounded AI skills are automatically distilled from heterogeneous traces into inspectable, correctable packages that capture both capabilities and behavioral patterns.",
     "aiKeywords": [
       "expert knowledge distillation",
@@ -1363272,7 +1363272,7 @@
     "announcementDate": "2026-06-10",
     "hfUpvotes": 4,
     "githubRepo": "https://github.com/yuzhenmao/DeLM",
-    "githubStars": 261,
+    "githubStars": 263,
     "aiSummary": "Decentralized Language Models (DeLM) framework enables scalable large language model reasoning through parallel agents that asynchronously coordinate via a shared verified context, improving performance and efficiency over centralized approaches.",
     "aiKeywords": [
       "multi-agent systems",
@@ -1368207,7 +1368207,7 @@
     "announcementDate": "2026-06-12",
     "hfUpvotes": 113,
     "githubRepo": "https://github.com/NVlabs/SpatialClaw",
-    "githubStars": 503,
+    "githubStars": 504,
     "aiSummary": "SpatialClaw is a training-free framework that uses code as an action interface to enable flexible, stateful spatial reasoning in vision-language models, achieving superior performance across diverse 3D/4D spatial reasoning tasks.",
     "aiKeywords": [
       "vision-language models",
@@ -1420276,7 +1420276,7 @@
     "announcementDate": "2026-07-03",
     "hfUpvotes": 66,
     "githubRepo": "https://github.com/AlayaLab/AgenticSTS",
-    "githubStars": 118,
+    "githubStars": 114,
     "aiSummary": "A bounded contract approach for long-horizon LLM agents uses typed retrieval to assemble fresh prompts, enabling isolated analysis of memory components and demonstrating improved performance in complex decision-making tasks.",
     "aiKeywords": [
       "long-horizon LLM agent",
@@ -1423215,7 +1423215,7 @@
     "announcementDate": "2026-07-06",
     "hfUpvotes": 12,
     "githubRepo": "https://github.com/Tencent/AI-Infra-Guard",
-    "githubStars": 7982,
+    "githubStars": 7986,
     "aiSummary": "AI-Infra-Guard is an open-source framework that addresses AI infrastructure security through layered detection paradigms spanning infrastructure, protocol, agent behavior, and model layers.",
     "aiKeywords": [
       "AI red teaming",
@@ -1430900,7 +1430900,7 @@
     "announcementDate": "2026-07-08",
     "hfUpvotes": 19,
     "githubRepo": "https://github.com/robbyant/lingbot-vla-v2",
-    "githubStars": 1164,
+    "githubStars": 1163,
     "aiSummary": "LingBot-VLA 2.0 enhances generalization across tasks and embodiments through expanded data preprocessing and training on diverse robot configurations, extends action space to include whole-body degrees of freedom for complex manipulation tasks, and incorporates predictive dynamics modeling using video representation and depth estimation for improved temporal reasoning.",
     "aiKeywords": [
       "VLA foundation models",
@@ -1445315,7 +1445315,7 @@
     "announcementDate": "2026-07-17",
     "hfUpvotes": 67,
     "githubRepo": "https://github.com/antins-labs/SearchOS",
-    "githubStars": 407,
+    "githubStars": 408,
     "aiSummary": "SearchOS is a multi-agent framework that externalizes search progress into shared structured states to prevent repetitive loops and improve information-seeking efficiency.",
     "aiKeywords": [
       "Tool-Integrated Large Language Models",
@@ -1447860,7 +1447860,7 @@
     "announcementDate": "2026-07-20",
     "hfUpvotes": 81,
     "githubRepo": "https://github.com/microsoft/Resource2Skill",
-    "githubStars": 650,
+    "githubStars": 653,
     "aiSummary": "RESOURCE2SKILL converts diverse multimedia tutorials and artifacts into structured, executable skills for software agents, improving performance through hierarchical retrieval, composition, and online acquisition.",
     "aiKeywords": [
       "multimodal skill format",
@@ -1450595,7 +1450595,7 @@
     "announcementDate": "2026-07-21",
     "hfUpvotes": 73,
     "githubRepo": "https://github.com/MCG-NJU/TimeLens2",
-    "githubStars": 147,
+    "githubStars": 148,
     "aiSummary": "TimeLens2 improves video temporal grounding by treating evidence as interval sets with robust multi-span supervision and a Wasserstein-based reward, achieving strong results across benchmarks.",
     "aiKeywords": [
       "video multimodal large language models",
@@ -1450708,7 +1450708,7 @@
     "announcementDate": "2026-07-21",
     "hfUpvotes": 92,
     "githubRepo": "https://github.com/ornamentt/DeepSearch-World",
-    "githubStars": 17,
+    "githubStars": 18,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -1452365,7 +1452365,7 @@
     "announcementDate": "2026-07-21",
     "hfUpvotes": 11,
     "githubRepo": "https://github.com/Droliven/HarmoHOI_project",
-    "githubStars": 4,
+    "githubStars": 5,
     "aiSummary": "HarmoHOI is a unified diffusion framework that jointly synthesizes synchronized multi-view hand-object interaction videos and globally aligned 3D point tracks by co-modeling RGB and 3D geometry within a multi-view diffusion transformer.",
     "aiKeywords": [
       "Hand-Object Interaction synthesis",
@@ -1459961,7 +1459961,7 @@
     ],
     "publishedDate": "2026-05-19T00:00:00.000Z",
     "announcementDate": "2026-07-27",
-    "hfUpvotes": 53,
+    "hfUpvotes": 54,
     "githubRepo": "https://github.com/OpenDCAI/Data-Preparation-Bench",
     "githubStars": 242,
     "aiSummary": "DataPrep-Bench unifies evaluation of LLM-driven data construction and quality assessment via downstream training utility across multiple domains, introducing a skill-guided construction agent and a distribution-based quality metric.",
@@ -1471395,7 +1471395,7 @@
     "announcementDate": "2026-07-31",
     "hfUpvotes": 151,
     "githubRepo": "https://github.com/MemTensor/Metis",
-    "githubStars": 186,
+    "githubStars": 187,
     "aiSummary": "Metis introduces memory foundation models that embed persistent, dynamically evolving native memory states and autonomous storage procedures directly into foundation models via memory attention and gradient-free updates.",
     "aiKeywords": [
       "memory foundation models",
@@ -1473652,7 +1473652,7 @@
     "announcementDate": "2026-07-31",
     "hfUpvotes": 16,
     "githubRepo": "https://github.com/zju3dv/INTACT-JEPA",
-    "githubStars": 1256,
+    "githubStars": 1293,
     "aiSummary": "INTACT is an end-to-end JEPA that learns intent-to-action mappings from unlabeled trajectories, enabling fast, search-free policies via distributional action laws with strong transfer and reduced sampling.",
     "aiKeywords": [
       "JEPA",
@@ -1491778,7 +1491778,7 @@
     "announcementDate": "2026-08-10",
     "hfUpvotes": 11,
     "githubRepo": "https://github.com/duplexgen/duplexgen-code",
-    "githubStars": 31,
+    "githubStars": 33,
     "aiSummary": "DuplexGen calibrates dialogue generation against human preferences to produce scenario-adaptive turn-taking behaviors in full-duplex interaction.",
     "aiKeywords": [
       "turn-taking",
@@ -1500819,7 +1500819,7 @@
     "announcementDate": "2026-08-14",
     "hfUpvotes": 47,
     "githubRepo": "https://github.com/ulab-uiuc/LLMRouter",
-    "githubStars": 3126,
+    "githubStars": 3127,
     "aiSummary": "LLM routing is formalized as a sequential decision process with a unified benchmark and modular infrastructure to compare and improve cost-effective model selection.",
     "aiKeywords": [
       "LLM routing",
@@ -1504118,7 +1504118,7 @@
     "announcementDate": "2026-08-17",
     "hfUpvotes": 115,
     "githubRepo": "https://github.com/24029100313/RA-Bench",
-    "githubStars": 137,
+    "githubStars": 131,
     "aiSummary": "A new benchmark for AI-generated video detection reveals that current detectors fail to generalize across realistic crisis-related videos and become less reliable as content spreads socially.",
     "aiKeywords": [
       "AI-generated video detection",
@@ -1515350,7 +1515350,7 @@
     "announcementDate": "2026-08-20",
     "hfUpvotes": 47,
     "githubRepo": "https://github.com/spade-rl/spade",
-    "githubStars": 135,
+    "githubStars": 136,
     "aiSummary": "SPADE is a self-play reinforcement learning framework where a language model designs adaptive executable training environments and learns to solve them, improving reasoning and tool-use performance through regret-based environment targeting.",
     "aiKeywords": [
       "self-play RL",
@@ -1521549,7 +1521549,7 @@
     "announcementDate": "2026-08-25",
     "hfUpvotes": 62,
     "githubRepo": "https://github.com/PrimeIntellect-ai/prime-agent",
-    "githubStars": 23152,
+    "githubStars": 23158,
     "aiSummary": "Prime Agent is an open-source harness that uses recursive subagents, persistent computation, and agent-to-agent coordination to extend language models' long-horizon capabilities across coding and reasoning tasks.",
     "aiKeywords": [
       "Recursive Language Model",
@@ -1552295,7 +1552295,7 @@
     "announcementDate": "2026-09-07",
     "hfUpvotes": 24,
     "githubRepo": "https://github.com/Friedrich-M/UniMate",
-    "githubStars": 2901,
+    "githubStars": 2906,
     "aiSummary": "UniMate is a unified diffusion transformer that generates articulated motion for arbitrary skeletons from text and rigged 3D assets without per-skeleton retraining, using topology-aware attention and a large curated motion dataset.",
     "aiKeywords": [
       "topology-aware diffusion transformer",
@@ -1570505,7 +1570505,7 @@
     "announcementDate": "2026-04-14",
     "hfUpvotes": 1,
     "githubRepo": "https://github.com/Joaoffg/SHARE",
-    "githubStars": 1,
+    "githubStars": 2,
     "aiSummary": "SHARE models are causal language models pre-trained specifically for social sciences and humanities that match general-purpose model performance while MIRROR provides a text review interface that preserves critical engagement without generating content.",
     "aiKeywords": [
       "causal language models",
@@ -1591631,7 +1591631,7 @@
     "announcementDate": "2026-04-03",
     "hfUpvotes": 6,
     "githubRepo": "https://github.com/katanemo/plano",
-    "githubStars": 7151,
+    "githubStars": 7150,
     "aiSummary": "A signal-based framework for efficiently triaging agentic interaction trajectories by computing low-cost indicators that identify informative samples without impacting online agent behavior.",
     "aiKeywords": [
       "agentic applications",
@@ -1600698,7 +1600698,7 @@
     "announcementDate": "2026-03-31",
     "hfUpvotes": 54,
     "githubRepo": "https://github.com/tulerfeng/Gen-Searcher",
-    "githubStars": 404,
+    "githubStars": 403,
     "aiSummary": "A search-augmented image generation agent is presented that performs multi-hop reasoning and search to collect textual knowledge and reference images for grounded generation, trained with supervised fine-tuning and agentic reinforcement learning with dual reward feedback.",
     "aiKeywords": [
       "search-augmented image generation",
@@ -1605167,7 +1605167,7 @@
     "announcementDate": "2026-03-30",
     "hfUpvotes": 37,
     "githubRepo": "https://github.com/ShandaAI/PackForcing",
-    "githubStars": 210,
+    "githubStars": 208,
     "aiSummary": "PackForcing enables efficient long-video generation through hierarchical KV-cache management and spatiotemporal compression while maintaining temporal consistency and reducing memory usage.",
     "aiKeywords": [
       "autoregressive video diffusion models",
@@ -1626083,7 +1626083,7 @@
     "announcementDate": "2026-03-19",
     "hfUpvotes": 137,
     "githubRepo": "https://github.com/aiming-lab/MetaClaw",
-    "githubStars": 3469,
+    "githubStars": 3468,
     "aiSummary": "A continual meta-learning framework for large language model agents that jointly evolves policies and reusable behavioral skills while minimizing downtime through opportunistic updates and skill-driven adaptation.",
     "aiKeywords": [
       "large language model agents",
@@ -1630542,7 +1630542,7 @@
     "announcementDate": "2026-03-18",
     "hfUpvotes": 37,
     "githubRepo": "https://github.com/yurakuratov/gradmem",
-    "githubStars": 41,
+    "githubStars": 42,
     "aiSummary": "GradMem enables efficient context storage and retrieval in language models through gradient-based memory writing that outperforms traditional forward-only approaches.",
     "aiKeywords": [
       "Transformers",
@@ -1632891,7 +1632891,7 @@
     "announcementDate": "2026-03-18",
     "hfUpvotes": 3,
     "githubRepo": "https://github.com/qualixar/superlocalmemory",
-    "githubStars": 298,
+    "githubStars": 299,
     "aiSummary": "Mathematical foundations for AI agent memory are established through information-geometric, sheaf-theoretic, and stochastic-dynamical approaches, enabling improved retrieval, lifecycle management, and contradiction detection.",
     "aiKeywords": [
       "Fisher information structure",
@@ -1640175,7 +1640175,7 @@
     "announcementDate": "2026-03-16",
     "hfUpvotes": 12,
     "githubRepo": "https://github.com/EvoScientist/EvoScientist",
-    "githubStars": 5098,
+    "githubStars": 5096,
     "aiSummary": "EvoScientist is an adaptive multi-agent framework that enhances scientific discovery by continuously learning from past interactions through persistent memory modules.",
     "aiKeywords": [
       "Large Language Models",
@@ -1650185,7 +1650185,7 @@
     "announcementDate": "2026-03-11",
     "hfUpvotes": 37,
     "githubRepo": "https://github.com/fishaudio/fish-speech",
-    "githubStars": 34199,
+    "githubStars": 34204,
     "aiSummary": "Fish Audio S2 is an open-source text-to-speech system with multi-speaker capabilities, multi-turn generation, and instruction-following control through natural-language descriptions, utilizing a multi-stage training approach and production-ready inference engine.",
     "aiKeywords": [
       "text-to-speech",
@@ -1652209,7 +1652209,7 @@
     "announcementDate": "2026-03-10",
     "hfUpvotes": 53,
     "githubRepo": "https://github.com/Junyi42/LoGeR",
-    "githubStars": 632,
+    "githubStars": 633,
     "aiSummary": "LoGeR enables long-term 3D video reconstruction by combining bidirectional priors with a hybrid memory system that includes parametric Test-Time Training and non-parametric sliding window attention mechanisms.",
     "aiKeywords": [
       "feedforward geometric foundation models",
@@ -1672690,7 +1672690,7 @@
     "announcementDate": "2026-02-27",
     "hfUpvotes": 44,
     "githubRepo": "https://github.com/AI9Stars/CapImagine",
-    "githubStars": 32,
+    "githubStars": 31,
     "aiSummary": "Research reveals that latent visual reasoning in multimodal models suffers from input-latent and latent-answer disconnects, leading to the proposal of CapImagine, a text-based approach that outperforms complex latent-space methods.",
     "aiKeywords": [
       "Multimodal Large Language Models",
@@ -1690146,7 +1690146,7 @@
     "announcementDate": "2026-02-18",
     "hfUpvotes": 223,
     "githubRepo": "https://github.com/zai-org/GLM-5",
-    "githubStars": 7527,
+    "githubStars": 7528,
     "aiSummary": "GLM-5 advances foundation models with DSA for cost reduction, asynchronous reinforcement learning for improved alignment, and enhanced coding capabilities for real-world software engineering.",
     "aiKeywords": [
       "DSA",
@@ -1690631,7 +1690631,7 @@
     "announcementDate": "2026-02-18",
     "hfUpvotes": 48,
     "githubRepo": "https://github.com/benchflow-ai/skillsbench",
-    "githubStars": 1970,
+    "githubStars": 1971,
     "aiSummary": "SkillsBench evaluates agent skills across 86 tasks and finds that curated skills improve performance significantly but inconsistently, while self-generated skills offer no benefit, indicating that models struggle to create useful procedural knowledge despite benefiting from curated versions.",
     "aiKeywords": [
       "agent skills",
@@ -1702443,7 +1702443,7 @@
     "announcementDate": "2026-02-13",
     "hfUpvotes": 9,
     "githubRepo": "https://github.com/allenai/molmospaces",
-    "githubStars": 549,
+    "githubStars": 551,
     "aiSummary": "MolmoSpaces presents an open ecosystem with diverse indoor environments and annotated objects for large-scale robot policy benchmarking across multiple tasks and simulators.",
     "aiKeywords": [
       "robot policies",
@@ -1714595,7 +1714595,7 @@
     "announcementDate": "2026-02-10",
     "hfUpvotes": 89,
     "githubRepo": "https://github.com/QuantaAlpha/QuantaAlpha",
-    "githubStars": 1730,
+    "githubStars": 1731,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -1747087,7 +1747087,7 @@
     "announcementDate": "2025-05-19",
     "hfUpvotes": 345,
     "githubRepo": "https://github.com/QwenLM/Qwen3",
-    "githubStars": 27823,
+    "githubStars": 27826,
     "aiSummary": "Qwen3, a unified series of large language models, integrates thinking and non-thinking modes, reduces computational resources, and achieves state-of-the-art performance across various tasks and languages.",
     "aiKeywords": [
       "large language models",
@@ -1757230,7 +1757230,7 @@
     "announcementDate": "2025-05-13",
     "hfUpvotes": 60,
     "githubRepo": "https://github.com/stepfun-ai/Step1X-3D",
-    "githubStars": 911,
+    "githubStars": 916,
     "aiSummary": "Step1X-3D addresses challenges in 3D generation through a hybrid VAE-DiT geometry generator and diffusion-based texture synthesis, achieving state-of-the-art results with an open-source framework.",
     "aiKeywords": [
       "hybrid VAE-DiT",
@@ -1795687,7 +1795687,7 @@
     "announcementDate": "2025-04-16",
     "hfUpvotes": 25,
     "githubRepo": "https://github.com/LeonGuertler/TextArena",
-    "githubStars": 443,
+    "githubStars": 444,
     "aiSummary": "TextArena is an open-source collection of competitive text-based games designed to evaluate dynamic social skills and agentic behavior in Large Language Models (LLMs).",
     "aiKeywords": [
       "Large Language Models",
@@ -1802177,7 +1802177,7 @@
     "announcementDate": "2025-04-14",
     "hfUpvotes": 35,
     "githubRepo": "https://github.com/om-ai-lab/VLM-R1",
-    "githubStars": 6043,
+    "githubStars": 6042,
     "aiSummary": "A reinforcement learning framework extends the capabilities of Vision-Language Models (VLMs) in visual reasoning by leveraging rule-based reward formulations, achieving competitive performance and superior generalization compared to supervised fine-tuning.",
     "aiKeywords": [
       "reinforcement learning",
@@ -1817136,7 +1817136,7 @@
     "announcementDate": "2025-04-04",
     "hfUpvotes": 54,
     "githubRepo": "https://github.com/JavisDiT/JavisDiT",
-    "githubStars": 390,
+    "githubStars": 391,
     "aiSummary": "JavisDiT, a Joint Audio-Video Diffusion Transformer, generates high-quality synchronized audio-video content using a Hierarchical Spatial-Temporal Synchronized Prior Estimator, excelling in a new benchmark with a robust synchronization metric.",
     "aiKeywords": [
       "Diffusion Transformer",
@@ -1850431,7 +1850431,7 @@
     "announcementDate": "2025-03-21",
     "hfUpvotes": 41,
     "githubRepo": "https://github.com/yandex-research/swd",
-    "githubStars": 129,
+    "githubStars": 130,
     "aiSummary": "A scale-wise distillation framework for diffusion models reduces computational costs and improves inference times by incorporating next-scale predictions and enhancing distribution matching methods.",
     "aiKeywords": [
       "diffusion models",
@@ -1854665,7 +1854665,7 @@
     "announcementDate": "2025-03-20",
     "hfUpvotes": 31,
     "githubRepo": "https://github.com/Roblox/cube",
-    "githubStars": 1378,
+    "githubStars": 1379,
     "aiSummary": "A foundation model for 3D intelligence tokenizes 3D shapes and integrates with LLMs for tasks like text-to-shape, shape-to-text, and text-to-scene generation, enabling scene analysis and reasoning in 3D development.",
     "aiKeywords": [
       "3D foundation model",
@@ -1888485,7 +1888485,7 @@
     "announcementDate": "2024-06-18",
     "hfUpvotes": 31,
     "githubRepo": "https://github.com/buaacyw/meshanything",
-    "githubStars": 2332,
+    "githubStars": 2333,
     "aiSummary": "MeshAnything, integrating VQ-VAE and a shape-conditioned transformer, generates high-quality, artist-created meshes with significantly reduced face count, improving efficiency compared to existing mesh extraction methods.",
     "aiKeywords": [
       "VQ-VAE",
@@ -1894283,7 +1894283,7 @@
     "announcementDate": "2024-06-14",
     "hfUpvotes": 103,
     "githubRepo": "https://github.com/DepthAnything/Depth-Anything-V2",
-    "githubStars": 9346,
+    "githubStars": 9349,
     "aiSummary": "Depth Anything V2 improves monocular depth estimation through synthetic images, larger teacher models, and pseudo-labeled real images, achieving better efficiency and accuracy than Stable Diffusion models.",
     "aiKeywords": [
       "monocular depth estimation",
@@ -1898029,7 +1898029,7 @@
     "announcementDate": "2024-06-14",
     "hfUpvotes": 5,
     "githubRepo": "https://github.com/desaixie/zeroverse",
-    "githubStars": 154,
+    "githubStars": 155,
     "aiSummary": "LRM-Zero, a 3D reconstruction model trained on synthesized data, achieves high visual quality comparable to models using real-world datasets.",
     "aiKeywords": [
       "Large Reconstruction Model",
@@ -1905209,7 +1905209,7 @@
     "announcementDate": "2024-06-10",
     "hfUpvotes": 27,
     "githubRepo": "https://github.com/allenai/wildbench",
-    "githubStars": 264,
+    "githubStars": 265,
     "aiSummary": "WildBench evaluates large language models using human-chatbot queries, providing tasks and metrics that correlate well with human-voted evaluations.",
     "aiKeywords": [
       "WildBench",
@@ -1941350,7 +1941350,7 @@
     "announcementDate": "2026-09-21",
     "hfUpvotes": 77,
     "githubRepo": "https://github.com/ant-intl/Code2Skill",
-    "githubStars": 356,
+    "githubStars": 357,
     "aiSummary": "Code2Skill automatically extracts verifiable procedural skills from source code to improve agent performance before interaction experience accumulates.",
     "aiKeywords": [
       "Code2Skill",
@@ -1941557,7 +1941557,7 @@
     "announcementDate": "2026-09-21",
     "hfUpvotes": 94,
     "githubRepo": "https://github.com/ruc-datalab/EvoOntology",
-    "githubStars": 1435,
+    "githubStars": 1437,
     "aiSummary": "EvoOntology introduces a self-evolving ontology layer with schema, content, and tool components that enables data agents to query heterogeneous sources at runtime and improves performance across benchmarks.",
     "aiKeywords": [
       "MCP server",
@@ -1944517,7 +1944517,7 @@
     "announcementDate": "2026-09-22",
     "hfUpvotes": 15,
     "githubRepo": "https://github.com/Siriuslala/physics",
-    "githubStars": 8,
+    "githubStars": 7,
     "aiSummary": "Researchers identify that rotary position embedding causes premature spatial locking in video diffusion models and propose a step-dependent frequency scaling fix to improve physical coherence.",
     "aiKeywords": [
       "text-to-video diffusion models",
@@ -1956332,7 +1956332,7 @@
     ],
     "publishedDate": "2026-09-24T00:00:00.000Z",
     "announcementDate": "2026-09-29",
-    "hfUpvotes": 43,
+    "hfUpvotes": 44,
     "githubRepo": "https://github.com/myboker/ATD",
     "githubStars": 55,
     "aiSummary": "Active Taskless Distillation enables language models to acquire task capabilities from a teacher using only single unrelated words, without direct task examples or model access.",
@@ -1973572,7 +1973572,7 @@
     "announcementDate": "2026-10-02",
     "hfUpvotes": 10,
     "githubRepo": "https://github.com/HKUSTDial/DataMagic",
-    "githubStars": 499,
+    "githubStars": 500,
     "aiSummary": "DataMagic automates data video creation from raw tables via declarative multi-agent orchestration, improving quality and efficiency over LLM baselines.",
     "aiKeywords": [
       "declarative specification",
@@ -1976142,7 +1976142,7 @@
     "announcementDate": "2026-10-05",
     "hfUpvotes": 26,
     "githubRepo": "https://github.com/Tanpig-X/PDE-JEPA",
-    "githubStars": 15,
+    "githubStars": 16,
     "aiSummary": "PDE-JEPA uses masked-latent prediction, geometry projection, and structured latent dynamics to learn predictive representations for parametric PDEs, improving accuracy and generalization to unseen parameters.",
     "aiKeywords": [
       "parametric partial differential equations",
@@ -1981621,7 +1981621,7 @@
     "announcementDate": "2026-10-06",
     "hfUpvotes": 15,
     "githubRepo": "https://github.com/Tencent-Hunyuan/Prism",
-    "githubStars": 1299,
+    "githubStars": 1300,
     "aiSummary": "Prism accelerates native joint video-audio generation at 2K by using dynamic sparse attention guided by local visual variance and audio-visual cross-attention to preserve semantic coherence and cross-modal interactions.",
     "aiKeywords": [
       "joint video-audio generation",
@@ -1987873,7 +1987873,7 @@
     "announcementDate": "2026-10-08",
     "hfUpvotes": 52,
     "githubRepo": "https://github.com/Dreamer-Toby/STEPQuant",
-    "githubStars": 107,
+    "githubStars": 108,
     "aiSummary": "STEPQuant is a spatial-temporal quantization framework that reduces memory usage of linear attention recurrent states by allocating precision based on error magnitude and memory lifetime.",
     "aiKeywords": [
       "linear attention",
@@ -1988074,7 +1988074,7 @@
     "announcementDate": "2026-10-08",
     "hfUpvotes": 103,
     "githubRepo": "https://github.com/nano-muse/nanoMuse",
-    "githubStars": 4618,
+    "githubStars": 4633,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2005051,7 +2005051,7 @@
     "announcementDate": "2026-10-14",
     "hfUpvotes": 14,
     "githubRepo": "https://github.com/MinghaoFu/lewam",
-    "githubStars": 405,
+    "githubStars": 406,
     "aiSummary": "LeWAM is an end-to-end joint-embedding predictive architecture that jointly learns latent dynamics and action flow matching for efficient planning and direct control.",
     "aiKeywords": [
       "joint-embedding predictive architectures",
@@ -2013795,7 +2013795,7 @@
     "announcementDate": "2026-10-15",
     "hfUpvotes": 27,
     "githubRepo": "https://github.com/StartLuxLabs/StartLux-Decision",
-    "githubStars": 1845,
+    "githubStars": 1836,
     "aiSummary": "StartLux-Decision introduces efficient and adaptive decision models using single-pass prediction and confidence-guided reasoning, trained via a three-stage pipeline with RLCD\u00b2 reinforcement learning, and evaluates them on Decision Index and the DecisionPivot benchmark.",
     "aiKeywords": [
       "bidirectional attention",
@@ -2077499,7 +2077499,7 @@
     "announcementDate": "2026-11-03",
     "hfUpvotes": 39,
     "githubRepo": "https://github.com/NTUneillee/PhotoGuider",
-    "githubStars": 60,
+    "githubStars": 61,
     "aiSummary": "PhotoGuider selects viewing directions and frames 360\u00b0 panoramas using shared composition-aware tokens and produces camera-parameter outputs with explanation-conditioned scoring.",
     "aiKeywords": [
       "MLLM",
@@ -2079226,7 +2079226,7 @@
     "announcementDate": "2026-11-03",
     "hfUpvotes": 2,
     "githubRepo": "https://github.com/TaoLiveAIGC/TaoMate-FVSR",
-    "githubStars": 149,
+    "githubStars": 152,
     "aiSummary": "An audio-guided framework restores facial details in AI-generated videos by combining reference-guided flow modeling with audio synchronization to resolve lip and dental ambiguity.",
     "aiKeywords": [
       "audio-guided facial video restoration",
@@ -2102912,7 +2102912,7 @@
     "announcementDate": "2026-11-11",
     "hfUpvotes": 35,
     "githubRepo": "https://github.com/huawei-csl/MACaQ",
-    "githubStars": 448,
+    "githubStars": 449,
     "aiSummary": "MACaQ is an MXFP4 W4A4 post-training quantization method that quantizes each linear layer independently using online activation transforms and Hessian-aware refinement, reducing cost while preserving accuracy across language and diffusion models.",
     "aiKeywords": [
       "weight-activation quantization",
@@ -2104738,7 +2104738,7 @@
     "announcementDate": "2026-11-12",
     "hfUpvotes": 13,
     "githubRepo": "https://github.com/mit-han-lab/EvolvingInfra",
-    "githubStars": 455,
+    "githubStars": 456,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2115858,7 +2115858,7 @@
     "announcementDate": "2026-11-17",
     "hfUpvotes": 5,
     "githubRepo": "https://github.com/AIGeeksGroup/JEPA4R",
-    "githubStars": 18,
+    "githubStars": 19,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2116121,7 +2116121,7 @@
     "announcementDate": "2026-11-17",
     "hfUpvotes": 24,
     "githubRepo": "https://github.com/LynnReal-AI/LynnReal",
-    "githubStars": 369,
+    "githubStars": 374,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": null,
@@ -2117858,7 +2117858,7 @@
     "announcementDate": "2026-11-18",
     "hfUpvotes": 57,
     "githubRepo": "https://github.com/effl-lab/Weight-Space-Programming",
-    "githubStars": 63,
+    "githubStars": 64,
     "aiSummary": "When large language models write neural network weights without gradient-based training, they tend to design sparse table or associative-memory models that outperform same-sized Transformers with far fewer parameters and faster GPU inference, though pretrained LLMs remain more accurate.",
     "aiKeywords": [
       "Transformer",
@@ -2118748,7 +2118748,7 @@
     "announcementDate": "2026-11-18",
     "hfUpvotes": 12,
     "githubRepo": "https://github.com/zfkarl/MedJev",
-    "githubStars": 22,
+    "githubStars": 23,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2121011,7 +2121011,7 @@
     "announcementDate": "2026-11-19",
     "hfUpvotes": 44,
     "githubRepo": "https://github.com/lijinzhao30/ALIVE",
-    "githubStars": 137,
+    "githubStars": 139,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2126855,7 +2126855,7 @@
     "announcementDate": "2026-11-20",
     "hfUpvotes": 9,
     "githubRepo": "https://github.com/DreamTechAI/Direct3D-V3",
-    "githubStars": 254,
+    "githubStars": 261,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2128957,7 +2128957,7 @@
     "announcementDate": "2026-11-23",
     "hfUpvotes": 65,
     "githubRepo": "https://github.com/yuhangdai427/NoPeWorld",
-    "githubStars": 216,
+    "githubStars": 219,
     "aiSummary": "A benchmark and lightweight framework leverage hidden states from frozen diffusion transformers to detect and prevent object penetration in interactive video world models, reducing physical violations and generalizing zero-shot.",
     "aiKeywords": [
       "interactive video world models",
@@ -2128994,7 +2128994,7 @@
     "announcementDate": "2026-11-23",
     "hfUpvotes": 47,
     "githubRepo": "https://github.com/DiffuSpace/Clover-35B-A3B-Preview",
-    "githubStars": 171,
+    "githubStars": 172,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2130957,7 +2130957,7 @@
     "announcementDate": "2026-11-24",
     "hfUpvotes": 18,
     "githubRepo": "https://github.com/AetherLabsAI/GameAnything",
-    "githubStars": 280,
+    "githubStars": 282,
     "aiSummary": "An open-source agentic platform and benchmark enable iterative transformation of multimodal inspirations into playable game extensions, revealing that coding agents can adapt reference content but still struggle with playable interactions and precise modifications.",
     "aiKeywords": [
       "agentic platform",
@@ -2135134,7 +2135134,7 @@
     "announcementDate": "2026-11-24",
     "hfUpvotes": 26,
     "githubRepo": "https://github.com/NUS-HPC-AI-Lab/LoopRes",
-    "githubStars": 121,
+    "githubStars": 122,
     "aiSummary": "LoopRes enables pretrained large language models to benefit from looped computation by letting layers attend to recent earlier loops with trainable loop-aware keys, yielding consistent gains and improved test-time scaling.",
     "aiKeywords": [
       "Looped Transformers",
@@ -2139146,7 +2139146,7 @@
     "announcementDate": "2026-11-25",
     "hfUpvotes": 18,
     "githubRepo": "https://github.com/Kiteretsu77/CodecOPSD",
-    "githubStars": 223,
+    "githubStars": 224,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": null,
@@ -2143223,7 +2143223,7 @@
     "announcementDate": "2026-11-26",
     "hfUpvotes": 24,
     "githubRepo": "https://github.com/White-YC/pixelmatte",
-    "githubStars": 189,
+    "githubStars": 190,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": null,
@@ -2151484,7 +2151484,7 @@
     "announcementDate": "2026-11-30",
     "hfUpvotes": 15,
     "githubRepo": "https://github.com/Robbyant/lingbot-map-v2",
-    "githubStars": 780,
+    "githubStars": 781,
     "aiSummary": "A streaming reconstruction model can correct accumulated drift by periodically reprocessing selected keyframes with bidirectional attention and updating its KV cache, avoiding offline refinement.",
     "aiKeywords": [
       "reconsolidation mechanism",
@@ -2152138,7 +2152138,7 @@
     "announcementDate": "2026-11-30",
     "hfUpvotes": 7,
     "githubRepo": "https://github.com/LiuJF1226/Entity3R",
-    "githubStars": 115,
+    "githubStars": 116,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": null,
@@ -2165085,7 +2165085,7 @@
     "announcementDate": "2026-12-02",
     "hfUpvotes": 44,
     "githubRepo": "https://github.com/microsoft/EvalOpt",
-    "githubStars": 79,
+    "githubStars": 81,
     "aiSummary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
     "aiKeywords": [
       "open-ended tasks",
@@ -2165460,7 +2165460,7 @@
     "announcementDate": "2026-12-02",
     "hfUpvotes": 57,
     "githubRepo": "https://github.com/uni-medical/Sage-Med-Harness",
-    "githubStars": 92,
+    "githubStars": 93,
     "aiSummary": "Sage-Med-Harness assembles and verifies reusable medical AI agents from a standardized component ecosystem and relation graph, enabling strong performance on viral genomics and pathology tasks.",
     "aiKeywords": [
       "medical agents",
@@ -2167162,7 +2167162,7 @@
     "announcementDate": "2026-12-02",
     "hfUpvotes": 26,
     "githubRepo": "https://github.com/SHAILAB-IPEC/EZCAM",
-    "githubStars": 159,
+    "githubStars": 165,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2167412,7 +2167412,7 @@
     "announcementDate": "2026-12-02",
     "hfUpvotes": 12,
     "githubRepo": "https://github.com/Visionary-Laboratory/LoopVGGT",
-    "githubStars": 55,
+    "githubStars": 56,
     "aiSummary": "Training-free looped inference with architecture-aware damped updates and cache mechanisms improves geometric predictions of pretrained feed-forward foundation models without retraining or fine-tuning.",
     "aiKeywords": [
       "pretrained feed-forward models",
@@ -2170529,7 +2170529,7 @@
     "announcementDate": "2026-12-03",
     "hfUpvotes": 11,
     "githubRepo": "https://github.com/YijingGuo-June/PVGT",
-    "githubStars": 42,
+    "githubStars": 43,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": null,
@@ -2184037,7 +2184037,7 @@
     "announcementDate": "2026-12-07",
     "hfUpvotes": 7,
     "githubRepo": "https://github.com/cvg/stereovit",
-    "githubStars": 90,
+    "githubStars": 91,
     "aiSummary": "StereoViT is a stereo vision transformer that predicts disparity in a single feed-forward pass and provides transferable stereo features, improving accuracy, speed, and robotic manipulation performance.",
     "aiKeywords": [
       "stereo vision transformer",
@@ -2193371,7 +2193371,7 @@
     "announcementDate": "2026-12-09",
     "hfUpvotes": 57,
     "githubRepo": "https://github.com/zgcagi/ZGCM-1.5",
-    "githubStars": 142,
+    "githubStars": 149,
     "aiSummary": "A fully open 27B model is post-trained through benchmark-driven task construction and environment-task recursive self-improvement, achieving strong benchmark performance and faster training and inference while revealing trade-offs in reasoning length and tool use.",
     "aiKeywords": [
       "benchmaxxing",
@@ -2198643,7 +2198643,7 @@
     "announcementDate": "2026-12-10",
     "hfUpvotes": 18,
     "githubRepo": "https://github.com/robbyant-research/VR4WAM",
-    "githubStars": 16,
+    "githubStars": 17,
     "aiSummary": "A controlled study of visual representation spaces for world-action models finds that representation latents aligned to a second space via Feature Forcing provide the best state and yield state-of-the-art robot policy results.",
     "aiKeywords": [
       "world-action models",
@@ -2202442,7 +2202442,7 @@
     "announcementDate": "2026-12-10",
     "hfUpvotes": 13,
     "githubRepo": "https://github.com/xkqin/SpatialRT",
-    "githubStars": 171,
+    "githubStars": 186,
     "aiSummary": "SpatialRT decouples physics from rendering to enable massive concurrent photorealistic embodied simulation, accelerating reinforcement learning, imitation, and world-action model training with zero-shot transfer to Unreal Engine.",
     "aiKeywords": [
       "generalist embodied agents",
@@ -2203870,7 +2203870,7 @@
     "announcementDate": "2026-12-11",
     "hfUpvotes": 95,
     "githubRepo": "https://github.com/QwenLM/Qwen-SVG",
-    "githubStars": 3447,
+    "githubStars": 3465,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2204039,7 +2204039,7 @@
     "announcementDate": "2026-12-11",
     "hfUpvotes": 44,
     "githubRepo": "https://github.com/Hongyang-Du/code_as_pixels",
-    "githubStars": 316,
+    "githubStars": 318,
     "aiSummary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
     "aiKeywords": [
       "diffusion",
@@ -2204161,7 +2204161,7 @@
     "announcementDate": "2026-12-11",
     "hfUpvotes": 22,
     "githubRepo": "https://github.com/weiyixue999/4K4World",
-    "githubStars": 133,
+    "githubStars": 135,
     "aiSummary": "4K4World reconstructs 3D Gaussian scenes from fewer than ten forward-facing 4K images in about two seconds, using a sparse non-uniform frustum voxel grid and progressive feature incorporation with a learned refiner to achieve high-quality 4K novel-view synthesis.",
     "aiKeywords": [
       "feed-forward 3D Gaussian Splatting",
@@ -2204667,7 +2204667,7 @@
     "announcementDate": "2026-12-11",
     "hfUpvotes": 31,
     "githubRepo": "https://github.com/Intellindust-AI-Lab/H2-DETR",
-    "githubStars": 68,
+    "githubStars": 74,
     "aiSummary": "A hierarchical hybrid vision transformer detector distills multi-scale features from a plain ViT teacher to improve small-object detection and achieves state-of-the-art real-time detection and instance segmentation.",
     "aiKeywords": [
       "knowledge distillation",
@@ -2209880,7 +2209880,7 @@
     ],
     "publishedDate": "2026-12-11T00:00:00.000Z",
     "announcementDate": "2026-12-14",
-    "hfUpvotes": 78,
+    "hfUpvotes": 79,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.",
@@ -2210184,7 +2210184,7 @@
     "announcementDate": "2026-12-14",
     "hfUpvotes": 15,
     "githubRepo": "https://github.com/robota-ai/robota",
-    "githubStars": 80,
+    "githubStars": 86,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2210585,7 +2210585,7 @@
     "announcementDate": "2026-12-14",
     "hfUpvotes": 24,
     "githubRepo": "https://github.com/QwenLM/Qwen-Image-2.1",
-    "githubStars": 2367,
+    "githubStars": 2371,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2210882,7 +2210882,7 @@
     "announcementDate": "2026-12-14",
     "hfUpvotes": 7,
     "githubRepo": "https://github.com/HengtaoWu/xlive",
-    "githubStars": 48,
+    "githubStars": 49,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": null,
@@ -2212041,7 +2212041,7 @@
     ],
     "publishedDate": "2026-12-11T00:00:00.000Z",
     "announcementDate": "2026-12-15",
-    "hfUpvotes": 152,
+    "hfUpvotes": 153,
     "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
     "githubStars": 11,
     "aiSummary": null,
@@ -2212297,7 +2212297,7 @@
     ],
     "publishedDate": "2026-12-11T00:00:00.000Z",
     "announcementDate": "2026-12-14",
-    "hfUpvotes": 8,
+    "hfUpvotes": 9,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": "A scalable index measures how well models predict their own behavior across tasks and reveals stable model rankings and a general self-awareness component.",
@@ -2212620,7 +2212620,7 @@
     "announcementDate": "2026-12-14",
     "hfUpvotes": 4,
     "githubRepo": "https://github.com/robinborth/Mosaic4D",
-    "githubStars": 44,
+    "githubStars": 46,
     "aiSummary": "Mosaic4D generates each video frame in its own camera-ray-anchored tight box and jointly solves all box placements, producing high-quality 4D meshes and scenes that remain accurate under large deformations.",
     "aiKeywords": [
       "4D mesh generation",
@@ -2212930,7 +2212930,7 @@
     ],
     "publishedDate": "2026-12-09T00:00:00.000Z",
     "announcementDate": "2026-12-14",
-    "hfUpvotes": 2,
+    "hfUpvotes": 3,
     "githubRepo": "https://github.com/joon-stack/LTA",
     "githubStars": 11,
     "aiSummary": "Latent Transform Attention models latent actions as orthogonal matrices used as relative transformations in attention, yielding compositional camera-controllable video world models trained via reconstruction and transferable to pretrained video diffusion models.",
@@ -2214762,7 +2214762,7 @@
     "announcementDate": "2026-12-15",
     "hfUpvotes": 41,
     "githubRepo": "https://github.com/camel-ai/camel",
-    "githubStars": 18133,
+    "githubStars": 18136,
     "aiSummary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
     "aiKeywords": [
       "multi-agent systems",
@@ -2215155,7 +2215155,7 @@
     "announcementDate": "2026-12-15",
     "hfUpvotes": 20,
     "githubRepo": "https://github.com/YoungbeomYoo/LiveSpace",
-    "githubStars": 10,
+    "githubStars": 11,
     "aiSummary": "LiveSpace is a training-free framework that incrementally builds online spatial memory from continuous video and uses query-aware plan-retrieve-answer with a frozen MLLM to answer spatial questions accurately and with low latency.",
     "aiKeywords": [
       "training-free framework",
@@ -2215310,7 +2215310,7 @@
     "announcementDate": "2026-12-15",
     "hfUpvotes": 23,
     "githubRepo": "https://github.com/facebookresearch/ArtRL",
-    "githubStars": 58,
+    "githubStars": 61,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": null,
@@ -2215591,7 +2215591,7 @@
     "announcementDate": "2026-12-15",
     "hfUpvotes": 7,
     "githubRepo": "https://github.com/Valen-Team/Valen",
-    "githubStars": 980,
+    "githubStars": 954,
     "aiSummary": null,
     "aiKeywords": [],
     "organization": {
@@ -2216132,7 +2216132,7 @@
     "announcementDate": "2026-12-15",
     "hfUpvotes": 2,
     "githubRepo": "https://github.com/neu-3dvi/DIRECT",
-    "githubStars": 7,
+    "githubStars": 8,
     "aiSummary": "DIRECT trains a direct text-driven humanoid controller in motion space with a composite denoiser, removing separate tracking policies and enabling efficient, stable, text-aligned one-step generation and zero-shot tracking.",
     "aiKeywords": [
       "text-driven humanoid control",
@@ -2216215,7 +2216215,7 @@
     ],
     "publishedDate": "2026-12-12T00:00:00.000Z",
     "announcementDate": "2026-12-15",
-    "hfUpvotes": 2,
+    "hfUpvotes": 3,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": null,
@@ -2217056,7 +2217056,7 @@
     ],
     "publishedDate": "2026-12-14T00:00:00.000Z",
     "announcementDate": "2026-12-15",
-    "hfUpvotes": 201,
+    "hfUpvotes": 209,
     "githubRepo": "https://github.com/HiDream-ai/API-World",
     "githubStars": 254,
     "aiSummary": null,
@@ -2217578,7 +2217578,7 @@
     ],
     "publishedDate": "2026-12-14T00:00:00.000Z",
     "announcementDate": "2026-12-16",
-    "hfUpvotes": 257,
+    "hfUpvotes": 258,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360\u00b0 panoramas, improving geometric and semantic performance without changing inference cost.",
@@ -2217692,7 +2217692,7 @@
     ],
     "publishedDate": "2026-12-14T00:00:00.000Z",
     "announcementDate": "2026-12-16",
-    "hfUpvotes": 77,
+    "hfUpvotes": 76,
     "githubRepo": "https://github.com/TencentARC/JiT-World",
     "githubStars": 97,
     "aiSummary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
@@ -2217968,7 +2217968,7 @@
     ],
     "publishedDate": "2026-12-14T00:00:00.000Z",
     "announcementDate": "2026-12-16",
-    "hfUpvotes": 39,
+    "hfUpvotes": 40,
     "githubRepo": "https://github.com/turturturturtur/InnovatorVL-v2-eval-harness",
     "githubStars": 8,
     "aiSummary": null,
@@ -2219364,7 +2219364,7 @@
     "announcementDate": "2026-12-16",
     "hfUpvotes": 7,
     "githubRepo": "https://github.com/EonHao/AgentEcho",
-    "githubStars": 3,
+    "githubStars": 5,
     "aiSummary": "A training-free back-channel that reveals which facts each agent lacks prevents LLM multi-agent systems from over-weighting shared information, greatly improving decision accuracy and scalability.",
     "aiKeywords": [
       "LLM multi-agent systems",
@@ -2220906,7 +2220906,7 @@
     ],
     "publishedDate": "2026-12-14T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 191,
+    "hfUpvotes": 192,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": null,
@@ -2220992,7 +2220992,7 @@
     ],
     "publishedDate": "2026-12-07T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 97,
+    "hfUpvotes": 98,
     "githubRepo": "https://github.com/Linxi000/attention-misalignment",
     "githubStars": 55,
     "aiSummary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
@@ -2221234,7 +2221234,7 @@
     ],
     "publishedDate": "2026-12-16T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 53,
+    "hfUpvotes": 54,
     "githubRepo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
     "githubStars": 12,
     "aiSummary": null,
@@ -2221435,7 +2221435,7 @@
     ],
     "publishedDate": "2026-12-16T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 32,
+    "hfUpvotes": 33,
     "githubRepo": "https://github.com/NoizAI/AuraWorld",
     "githubStars": 45,
     "aiSummary": null,
@@ -2221632,7 +2221632,7 @@
     ],
     "publishedDate": "2026-12-14T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 26,
+    "hfUpvotes": 27,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": null,
@@ -2221936,7 +2221936,7 @@
     "announcementDate": "2026-12-17",
     "hfUpvotes": 16,
     "githubRepo": "https://github.com/bijiaxihh/Toy-Challenge",
-    "githubStars": 11,
+    "githubStars": 12,
     "aiSummary": "A new benchmark of interactive toy tasks shows that frontier AI agents handle static visual perception well but struggle with active exploration and rule induction, identifying the perception-action loop as the central bottleneck.",
     "aiKeywords": [
       "frontier AI agents",
@@ -2222052,7 +2222052,7 @@
     ],
     "publishedDate": "2026-12-16T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 13,
+    "hfUpvotes": 14,
     "githubRepo": "https://github.com/iuiuJaon/Lorikeet",
     "githubStars": 38,
     "aiSummary": "Lorikeet unifies 13 panoramic photography, perception, and editing tasks in a single multimodal framework that accepts both unstitched dual-fisheye and equirectangular inputs and uses prompt-guided generation and view-consistent text generation without task-specific heads or adapters.",
@@ -2222236,7 +2222236,7 @@
     ],
     "publishedDate": "2026-12-07T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 9,
+    "hfUpvotes": 10,
     "githubRepo": "https://github.com/adamcwan/mathes",
     "githubStars": 62,
     "aiSummary": null,
@@ -2222323,7 +2222323,7 @@
     ],
     "publishedDate": "2026-12-16T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 12,
+    "hfUpvotes": 14,
     "githubRepo": "https://github.com/NVlabs/fastgen",
     "githubStars": 1155,
     "aiSummary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in real time.",
@@ -2222509,7 +2222509,7 @@
     "announcementDate": "2026-12-17",
     "hfUpvotes": 5,
     "githubRepo": "https://github.com/sarapieri/plami",
-    "githubStars": 4,
+    "githubStars": 9,
     "aiSummary": "PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to improve long-horizon robot task success while reducing inference cost.",
     "aiKeywords": [
       "vision-language-action models",
@@ -2222653,7 +2222653,7 @@
     ],
     "publishedDate": "2026-12-16T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 5,
+    "hfUpvotes": 6,
     "githubRepo": "https://github.com/taoszhang/JevAgent",
     "githubStars": 4,
     "aiSummary": "JevAgent replaces a pretrained vision-language model's vocabulary head with a linear decision head and applies reinforcement learning to enable fast, System 1-like action selection, achieving top results on interactive game and mobile GUI benchmarks.",
@@ -2222788,7 +2222788,7 @@
     ],
     "publishedDate": "2026-12-16T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 13,
+    "hfUpvotes": 14,
     "githubRepo": "https://github.com/facebookresearch/DeFormer",
     "githubStars": 11,
     "aiSummary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
@@ -2223168,7 +2223168,7 @@
     "announcementDate": "2026-12-17",
     "hfUpvotes": 2,
     "githubRepo": "https://github.com/fanegg/NanoRelive",
-    "githubStars": 4,
+    "githubStars": 7,
     "aiSummary": "A framework stores scenes as editable Gaussian proxies and compact tokens to enable real-time, high-fidelity video replay and object editing across static and dynamic scenes.",
     "aiKeywords": [
       "editable scene proxy",
@@ -2223340,7 +2223340,7 @@
     ],
     "publishedDate": "2026-12-04T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 2,
+    "hfUpvotes": 3,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": "A risk-aware framework for small-large language model collaboration dynamically decides when and how to intervene at the step level, improving reasoning accuracy while balancing computation.",
@@ -2223592,7 +2223592,7 @@
     ],
     "publishedDate": "2026-12-16T16:05:24.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 0,
+    "hfUpvotes": 1,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": "LLM agents can perform federated search across website-specific search engines discovered via schema.org SearchAction markup, and a benchmark shows an LLM reranker substantially outperforms BM25 for selecting the right site.",
@@ -2223758,7 +2223758,7 @@
     ],
     "publishedDate": "2026-12-15T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 12,
+    "hfUpvotes": 14,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": null,
@@ -2223870,7 +2223870,7 @@
     ],
     "publishedDate": "2026-12-15T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 5,
+    "hfUpvotes": 7,
     "githubRepo": "https://github.com/brownvc/R3GAN2",
     "githubStars": 2,
     "aiSummary": "Redesigning R3GAN's discriminator to prevent activation magnitude growth improves FID and parameter efficiency for GAN-based image generation.",
@@ -2224096,9 +2224096,9 @@
     ],
     "publishedDate": "2026-12-13T00:00:00.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 1,
+    "hfUpvotes": 2,
     "githubRepo": "https://github.com/billwang485/ArchEval-Bench",
-    "githubStars": null,
+    "githubStars": 2,
     "aiSummary": "A benchmark infrastructure and suite for computer architecture design tasks shows that current AI coding agents outperform published baselines but not improved baselines, while AI assistance makes rigorous benchmark construction feasible for small teams.",
     "aiKeywords": [
       "autonomous AI agents",
@@ -2224258,7 +2224258,7 @@
     ],
     "publishedDate": "2026-12-15T16:54:03.000Z",
     "announcementDate": "2026-12-17",
-    "hfUpvotes": 0,
+    "hfUpvotes": 1,
     "githubRepo": null,
     "githubStars": null,
     "aiSummary": "Distilled Memory Evolution enables fixed language-model agents to continually improve from scientific experience by distilling unlabeled attempts into human-readable principles, yielding benchmark gains and transferable biomedical analysis improvements.",
@@ -2224283,5 +2224283,88 @@
       "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/61ac8f8a00d01045fca0ad2f/i6NbgDbmcPLM3IciHqhvZ.jpeg"
     },
     "thumbnail": "https://cdn-uploads.huggingface.co/production/uploads/62d691726279202d95f86bb6/tCUW30XH-PfnXMhytQ4bF.gif"
+  },
+  {
+    "id": "2612.25282",
+    "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+    "abstract": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \\roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains.",
+    "authors": [
+      {
+        "_id": "6b244ca5f8c3cd345a5eff8e",
+        "name": "Hui Liu",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff8f",
+        "name": "Ziwei Wu",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff90",
+        "name": "Ziwei Dong",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff91",
+        "name": "Yan Han",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff92",
+        "name": "Juanhui Li",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff93",
+        "name": "Xing Wu",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff94",
+        "name": "Hongye Sun",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff95",
+        "name": "Rui Mao",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff96",
+        "name": "Zhiji Liu",
+        "hidden": false
+      },
+      {
+        "_id": "6b244ca5f8c3cd345a5eff97",
+        "name": "Qi He",
+        "hidden": false
+      }
+    ],
+    "publishedDate": "2026-12-15T18:31:32.000Z",
+    "announcementDate": "2026-12-17",
+    "hfUpvotes": 10,
+    "githubRepo": null,
+    "githubStars": null,
+    "aiSummary": "A rolling-verified workflow enables AI agents to improve continually from noisy interaction feedback by proposing changes and validating them on later tasks, achieving better held-out performance than baselines.",
+    "aiKeywords": [
+      "Recursive self-improvement",
+      "RSI",
+      "AI agents",
+      "noisy feedback",
+      "continual improvement",
+      "rolling-verified workflow",
+      "RoVeRSI",
+      "continual-learning benchmark",
+      "held-out performance",
+      "clean supervision",
+      "feedback stream"
+    ],
+    "organization": {
+      "_id": "5e6485f787403103f9f1055e",
+      "name": "microsoft",
+      "fullname": "Microsoft",
+      "avatar": "https://cdn-avatars.huggingface.co/v1/production/uploads/1583646260758-5e64858c87403103f9f1055d.png"
+    },
+    "thumbnail": "https://cdn-uploads.huggingface.co/production/uploads/6601d48c92e663923270fe35/hBVoc4cupL0nS8mI_HVNa.png"
   }
 ]
